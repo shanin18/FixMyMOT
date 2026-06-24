@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\mot\\\\src\\\\lib\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\mot\\\\content\\\\guides\")"
+    ]
+  }
+}
