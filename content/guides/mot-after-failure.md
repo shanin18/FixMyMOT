@@ -28,7 +28,7 @@ The garage that tested your car may charge more for repairs. Independent garages
 
 Before authorising any repair work, get at least 3 quotes. Provide each garage with your VT30 failure sheet so they're quoting for the same work.
 
-Fail2Fix makes this easy — enter your reg plate, share your postcode, and we'll match you with up to 3 vetted local garages who will each contact you with a fixed-price quote. Free, fast, and no obligation.
+FixMyMOT makes this easy — enter your reg plate, share your postcode, and we'll match you with up to 3 vetted local garages who will each contact you with a fixed-price quote. Free, fast, and no obligation.
 
 ## Step 5: Check for a Free Retest
 

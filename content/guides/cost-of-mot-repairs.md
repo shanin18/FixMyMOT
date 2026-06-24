@@ -72,6 +72,6 @@ Labour rates in the UK vary significantly by region and garage type. A franchise
 
 ## How to Avoid Overpaying
 
-The best way to ensure a fair price is to **get multiple quotes**. Fail2Fix matches your failed MOT vehicle with up to 3 vetted local garages who each provide a fixed-price quote — completely free and with no obligation to book.
+The best way to ensure a fair price is to **get multiple quotes**. FixMyMOT matches your failed MOT vehicle with up to 3 vetted local garages who each provide a fixed-price quote — completely free and with no obligation to book.
 
 > **Enter your reg plate at the top of this page to compare free quotes now.**

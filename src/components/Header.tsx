@@ -12,12 +12,12 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
           <div className="bg-[#d62b31] rounded px-2 py-1">
-            <span className="font-black text-white text-lg tracking-tight">F2F</span>
+            <span className="font-black text-white text-lg tracking-tight">FMM</span>
           </div>
           <div>
-            <span className="font-black text-white text-lg">Fail</span>
-            <span className="font-black text-[#d62b31] text-lg">2</span>
             <span className="font-black text-white text-lg">Fix</span>
+            <span className="font-black text-[#d62b31] text-lg">My</span>
+            <span className="font-black text-white text-lg">MOT</span>
           </div>
         </Link>
 

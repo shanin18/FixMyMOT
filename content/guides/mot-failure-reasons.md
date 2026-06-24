@@ -74,6 +74,6 @@ Seat belts must lock correctly, retract properly, and show no signs of fraying o
 
 ## What to Do After Failing Your MOT
 
-You don't need to accept the first repair quote you receive. Use Fail2Fix to get up to 3 free, no-obligation quotes from vetted garages near you — and only book with the one you trust.
+You don't need to accept the first repair quote you receive. Use FixMyMOT to get up to 3 free, no-obligation quotes from vetted garages near you — and only book with the one you trust.
 
 > **Get your free MOT repair quotes now — enter your reg plate at the top of the page.**

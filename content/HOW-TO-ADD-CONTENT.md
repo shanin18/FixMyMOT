@@ -1,6 +1,6 @@
 # How to Add New SEO Pages (No Coding Required)
 
-This guide explains how to create a new page on the Fail2Fix website by adding a single Markdown file. No developer needed.
+This guide explains how to create a new page on the FixMyMOT website by adding a single Markdown file. No developer needed.
 
 ---
 
@@ -9,13 +9,13 @@ This guide explains how to create a new page on the Fail2Fix website by adding a
 Every file you create in the `content/guides/` folder automatically becomes a live page on the website at:
 
 ```
-https://fail2fix.co.uk/guides/YOUR-FILE-NAME
+https://fix-my-mot.vercel.app/guides/YOUR-FILE-NAME
 ```
 
 For example, if you create `content/guides/mot-repairs-birmingham.md`, the page will go live at:
 
 ```
-https://fail2fix.co.uk/guides/mot-repairs-birmingham
+https://fix-my-mot.vercel.app/guides/mot-repairs-birmingham
 ```
 
 ---
@@ -89,7 +89,7 @@ That's it. On next deploy (or immediately in development), the page is live. No 
 - **Length**: Aim for 500–1,000 words per page minimum
 - **Internal links**: Link to other guides and back to the homepage quote form using `[text](/guides/other-slug)` or `[Get free quotes](/#get-quotes)`
 - **Keywords**: Use the main keyword naturally in your first paragraph and in at least one heading
-- **Location pages**: Use a consistent structure — intro, common local failures, pricing table, how Fail2Fix helps, CTA
+- **Location pages**: Use a consistent structure — intro, common local failures, pricing table, how FixMyMOT helps, CTA
 
 ---
 
@@ -107,7 +107,7 @@ category: "Location Guide"
 location: "Leeds"
 ---
 
-If your car has failed its MOT in Leeds, Fail2Fix can match you with trusted local mechanics offering competitive fixed-price quotes.
+If your car has failed its MOT in Leeds, FixMyMOT can match you with trusted local mechanics offering competitive fixed-price quotes.
 
 ## Common MOT Failures in Leeds
 

@@ -9,10 +9,10 @@ export default function Footer() {
           <div className="md:col-span-1">
             <div className="flex items-center gap-2 mb-3">
               <div className="bg-[#d62b31] rounded px-2 py-1">
-                <span className="font-black text-white text-base">F2F</span>
+                <span className="font-black text-white text-base">FMM</span>
               </div>
               <span className="font-black text-white text-lg">
-                Fail<span className="text-[#d62b31]">2</span>Fix
+                Fix<span className="text-[#d62b31]">My</span>MOT
               </span>
             </div>
             <p className="text-sm leading-relaxed">
@@ -54,9 +54,9 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-2 text-xs">
-          <p>© {new Date().getFullYear()} Fail2Fix. All rights reserved. Registered in England & Wales.</p>
+          <p>© {new Date().getFullYear()} FixMyMOT. All rights reserved. Registered in England & Wales.</p>
           <p>
-            Fail2Fix is a lead generation service — we connect drivers with independent garages.
+            FixMyMOT is a lead generation service — we connect drivers with independent garages.
             We are not a garage or repair service.
           </p>
         </div>

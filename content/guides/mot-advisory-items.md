@@ -59,6 +59,6 @@ It depends on the item. Here's a simple rule:
 
 ## Getting Quotes for Advisory Work
 
-Many garages will quote advisory repairs at the same time as MOT failures. Use Fail2Fix to get free quotes that cover both your failures and advisories — so you can fix everything in one visit and save on labour costs.
+Many garages will quote advisory repairs at the same time as MOT failures. Use FixMyMOT to get free quotes that cover both your failures and advisories — so you can fix everything in one visit and save on labour costs.
 
 > **Get free repair quotes for your MOT failure and advisory items → enter your reg plate above.**

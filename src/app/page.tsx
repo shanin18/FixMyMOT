@@ -30,7 +30,7 @@ const TESTIMONIALS = [
   {
     name: "Karen T.",
     location: "Manchester",
-    text: "My car failed on brakes. Fail2Fix got me 3 quotes within an hour. Saved £140 compared to my usual garage!",
+    text: "My car failed on brakes. FixMyMOT got me 3 quotes within an hour. Saved £140 compared to my usual garage!",
     stars: 5,
   },
   {
@@ -105,7 +105,7 @@ export default function HomePage() {
       <section id="how-it-works" className="py-16 md:py-20 px-4 bg-gray-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-black text-[#0d1b2a] mb-3">How Fail2Fix Works</h2>
+            <h2 className="text-3xl font-black text-[#0d1b2a] mb-3">How FixMyMOT Works</h2>
             <p className="text-gray-600 max-w-xl mx-auto">Three simple steps from failed MOT to booked repair — in under 2 hours.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -126,7 +126,7 @@ export default function HomePage() {
       <section className="py-16 md:py-20 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-black text-[#0d1b2a] mb-3">Why Choose Fail2Fix?</h2>
+            <h2 className="text-3xl font-black text-[#0d1b2a] mb-3">Why Choose FixMyMOT?</h2>
             <p className="text-gray-600 max-w-xl mx-auto">We do the hard work so you don&apos;t have to.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">

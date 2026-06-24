@@ -7,7 +7,7 @@ category: "Location Guide"
 location: "Manchester"
 ---
 
-If your car has failed its MOT in Manchester or the surrounding Greater Manchester area, Fail2Fix can match you with vetted local mechanics who offer competitive, fixed-price repair quotes.
+If your car has failed its MOT in Manchester or the surrounding Greater Manchester area, FixMyMOT can match you with vetted local mechanics who offer competitive, fixed-price repair quotes.
 
 ## MOT Repair Services in Manchester
 
@@ -38,7 +38,7 @@ Prices at independent garages in Manchester are typically 25–40% lower than fr
 
 ## How to Find a Trusted Garage in Manchester
 
-Every garage in the Fail2Fix network is independently verified for:
+Every garage in the FixMyMOT network is independently verified for:
 
 - Valid trading history and accreditations
 - Fair and transparent pricing

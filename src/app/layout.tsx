@@ -11,15 +11,15 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: "Fail2Fix — Free MOT Repair Quotes from Local UK Garages",
-    template: "%s | Fail2Fix",
+    default: "FixMyMOT — Free MOT Repair Quotes from Local UK Garages",
+    template: "%s | FixMyMOT",
   },
   description:
     "Failed your MOT? Get free, no-obligation repair quotes from vetted local garages across the UK. Fast matching, trusted mechanics.",
   keywords: ["MOT failure", "MOT repair quotes", "failed MOT UK", "local garage quotes", "cheap MOT repairs"],
-  metadataBase: new URL("https://fail2fix.co.uk"),
+  metadataBase: new URL("https://fix-my-mot.vercel.app"),
   openGraph: {
-    siteName: "Fail2Fix",
+    siteName: "FixMyMOT",
     type: "website",
     locale: "en_GB",
   },
