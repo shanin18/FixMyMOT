@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FixMyMOT
+
+A UK lead generation platform connecting drivers who've failed their MOT with vetted local garages for free repair quotes. Built with Next.js 15, TypeScript, and Tailwind CSS — deployed on Vercel.
+
+**Live site:** https://fix-my-mot.vercel.app
+
+---
+
+## Features
+
+- **MOT Quote Request Flow** — 2-step form with UK registration plate input, postcode, contact details, and failure reason selector. Client-side validation and confirmation state included.
+- **Markdown Content System** — Add a `.md` file to `/content/guides/` and Next.js automatically generates a fully SEO-optimised page. No code changes needed.
+- **SEO Pages** — 5 pre-built guides targeting high-intent MOT repair keywords and UK location searches.
+- **On-page SEO** — Meta title, description, Open Graph, and keywords on every page via the Next.js Metadata API.
+- **Fully Responsive** — Mobile-first layout across all pages.
+- **Static Generation** — All pages pre-rendered at build time for fast load speeds.
+
+---
+
+## Tech Stack
+
+| Tool | Purpose |
+|---|---|
+| Next.js 15 (App Router) | Framework |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| gray-matter | Markdown frontmatter parsing |
+| remark / remark-html | Markdown to HTML conversion |
+| Vercel | Hosting & deployment |
+
+---
+
+## Project Structure
+
+```
+├── content/
+│   ├── HOW-TO-ADD-CONTENT.md     # Guide for non-developers adding pages
+│   └── guides/                   # SEO content pages (Markdown)
+│       ├── mot-failure-reasons.md
+│       ├── cost-of-mot-repairs.md
+│       ├── mot-advisory-items.md
+│       ├── mot-after-failure.md
+│       └── mot-repairs-manchester.md
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx            # Root layout with metadata
+│   │   ├── page.tsx              # Homepage
+│   │   └── guides/
+│   │       ├── page.tsx          # Guides index
+│   │       └── [slug]/
+│   │           └── page.tsx      # Dynamic guide page
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   └── MotLookupForm.tsx     # MOT quote request form (client component)
+│   └── lib/
+│       └── content.ts            # Markdown utilities (read, parse, list)
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Adding a New SEO Page
 
-## Learn More
+Drop a Markdown file into `content/guides/`:
 
-To learn more about Next.js, take a look at the following resources:
+```markdown
+---
+title: "MOT Repair Quotes in Birmingham"
+description: "Failed your MOT in Birmingham? Get 3 free quotes from vetted local garages."
+date: "2024-07-01"
+keywords: ["mot repair birmingham", "garage quotes birmingham"]
+category: "Location Guide"
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Your content here...
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The page goes live at `/guides/mot-repairs-birmingham` automatically on next deploy. See `content/HOW-TO-ADD-CONTENT.md` for the full guide.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Push to GitHub and import the repository on [Vercel](https://vercel.com). No extra configuration needed — Vercel auto-detects Next.js and runs the build. A unique preview URL is generated for every push.
+
+```bash
+npm run build   # Verify build locally before pushing
+```
